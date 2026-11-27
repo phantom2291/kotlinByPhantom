@@ -1,0 +1,42 @@
+kotlin-native/libllvmext/src/main/cpp/CAPIExtensions.cpp
+  s_175b1547b98e17::t_ee37392b456b3b 16,18-19,24-48
+  s_175b1547b98e17::t_918f756e423cb3 159-168
+  s_175b1547b98e17::t_13af1d1a25eefb 49
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "5.30.10",
+  "base_commit_sha": "8dd75ff7245def5357cced93abb7e045f06888b9",
+  "prompts": {},
+  "humans": {
+    "h_78211a3077e3d1": {
+      "author": "qq_49092415 <zhengsunliang@huawei.com>"
+    }
+  },
+  "sessions": {
+    "s_175b1547b98e17": {
+      "agent_id": {
+        "tool": "opencode2",
+        "id": "ses_df9ff43d9ffe8EqsPjUHwl6lbg",
+        "model": "deepseek-v4-flash"
+      },
+      "human_author": "phantom2291 <phantom2291@users.noreply.github.com>",
+      "custom_attributes": {
+        "stats_models": {"deepseek-v4-flash":{"additions":39}},
+        "stats_total_additions": 39
+      }
+    },
+    "s_32f6357eaeda8c": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "abea89a7-8859-4640-81b2-7fa19dc7859d",
+        "model": "default"
+      },
+      "human_author": "phantom2291 <phantom2291@users.noreply.github.com>",
+      "custom_attributes": {
+        "stats_models": {"default":{"additions":495717}},
+        "stats_total_additions": 495717
+      }
+    }
+  }
+}
