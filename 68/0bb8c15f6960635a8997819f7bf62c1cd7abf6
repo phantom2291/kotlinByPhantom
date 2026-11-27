@@ -22,8 +22,8 @@ kotlin-native/libllvmext/src/main/cpp/CAPIExtensions.cpp
       },
       "human_author": "phantom2291 <phantom2291@users.noreply.github.com>",
       "custom_attributes": {
-        "stats_models": {"deepseek-v4-flash":{"additions":78}},
-        "stats_total_additions": 78
+        "stats_models": {"deepseek-v4-flash":{"additions":117}},
+        "stats_total_additions": 117
       }
     },
     "s_32f6357eaeda8c": {
@@ -34,8 +34,8 @@ kotlin-native/libllvmext/src/main/cpp/CAPIExtensions.cpp
       },
       "human_author": "phantom2291 <phantom2291@users.noreply.github.com>",
       "custom_attributes": {
-        "stats_models": {"default":{"additions":991434}},
-        "stats_total_additions": 991434
+        "stats_models": {"default":{"additions":1487151}},
+        "stats_total_additions": 1487151
       }
     }
   }
