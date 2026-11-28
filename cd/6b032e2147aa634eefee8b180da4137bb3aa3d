@@ -1,0 +1,35 @@
+kotlin-native/backend.native/compiler/ir/backend.native/src/org/jetbrains/kotlin/backend/konan/optimizations/DevirtualizationAnalysis.kt
+  s_c13651dc12ec67::t_0eff43babd66a6 1136,1140
+  s_c13651dc12ec67::t_3461ca26c46c02 1134-1135
+compiler/testData/codegen/box/devirtualization/interfaceHashZero.kt
+  s_c13651dc12ec67::t_38cd59817cfbd8 1-38
+kotlin-native/backend.native/compiler/ir/backend.native/test/org/jetbrains/kotlin/backend/konan/optimizations/VirtualDispatchKeyTest.kt
+  s_c13651dc12ec67::t_b05865166e718f 1-13,16-94
+  s_c13651dc12ec67::t_90bad7ff63a739 14-15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "5.30.10",
+  "base_commit_sha": "cd6b032e2147aa634eefee8b180da4137bb3aa3d",
+  "prompts": {},
+  "humans": {
+    "h_78211a3077e3d1": {
+      "author": "qq_49092415 <zhengsunliang@huawei.com>"
+    }
+  },
+  "sessions": {
+    "s_c13651dc12ec67": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "96b596ce-eac6-42a6-8066-e9e28b4619fc",
+        "model": "grok-4.7"
+      },
+      "human_author": "phantom2291 <phantom2291@users.noreply.github.com>",
+      "custom_attributes": {
+        "stats_models": {"grok-4.7":{"additions":1486896,"deletions":18}},
+        "stats_total_additions": 1486896,
+        "stats_total_deletions": 18
+      }
+    }
+  }
+}
