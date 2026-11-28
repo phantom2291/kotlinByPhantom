@@ -1,0 +1,28 @@
+kotlin-native/backend.native/compiler/ir/backend.native/src/org/jetbrains/kotlin/backend/konan/optimizations/DevirtualizationAnalysis.kt
+  s_c13651dc12ec67::t_0eff43babd66a6 1134-1136,1140
+compiler/testData/codegen/box/devirtualization/interfaceHashZero.kt
+  s_c13651dc12ec67::t_38cd59817cfbd8 1-38
+kotlin-native/backend.native/compiler/ir/backend.native/test/org/jetbrains/kotlin/backend/konan/optimizations/VirtualDispatchKeyTest.kt
+  s_c13651dc12ec67::t_b05865166e718f 1-94
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "5.30.10",
+  "base_commit_sha": "b5c624c911aa41f79d463cea6ed58160152d95a0",
+  "prompts": {},
+  "sessions": {
+    "s_c13651dc12ec67": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "96b596ce-eac6-42a6-8066-e9e28b4619fc",
+        "model": "grok-4.7"
+      },
+      "human_author": "phantom2291 <phantom2291@users.noreply.github.com>",
+      "custom_attributes": {
+        "stats_models": {"grok-4.7":{"additions":4,"deletions":2}},
+        "stats_total_additions": 4,
+        "stats_total_deletions": 2
+      }
+    }
+  }
+}
