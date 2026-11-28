@@ -22,9 +22,9 @@ kotlin-native/backend.native/compiler/ir/backend.native/src/org/jetbrains/kotlin
       },
       "human_author": "phantom2291 <phantom2291@users.noreply.github.com>",
       "custom_attributes": {
-        "stats_models": {"grok-4.7":{"additions":495628,"deletions":4}},
-        "stats_total_additions": 495628,
-        "stats_total_deletions": 4
+        "stats_models": {"grok-4.7":{"additions":991256,"deletions":8}},
+        "stats_total_additions": 991256,
+        "stats_total_deletions": 8
       }
     }
   }
