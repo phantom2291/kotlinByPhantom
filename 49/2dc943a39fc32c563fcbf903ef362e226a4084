@@ -1,0 +1,41 @@
+kotlin-native/backend.native/compiler/ir/backend.native/src/org/jetbrains/kotlin/backend/konan/optimizations/DevirtualizationAnalysis.kt
+  s_69a546793ff94d::t_c3bf51af7e7758 1134-1137,1139-1141,1144,1147
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "5.30.13",
+  "base_commit_sha": "492dc943a39fc32c563fcbf903ef362e226a4084",
+  "prompts": {},
+  "humans": {
+    "h_78211a3077e3d1": {
+      "author": "qq_49092415 <zhengsunliang@huawei.com>"
+    }
+  },
+  "sessions": {
+    "s_69a546793ff94d": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "f5945b33-fb68-48aa-962a-511426ea34d4",
+        "model": "default"
+      },
+      "human_author": "phantom2291 <phantom2291@users.noreply.github.com>",
+      "custom_attributes": {
+        "stats_models": {"default":{"additions":9,"deletions":5}},
+        "stats_total_additions": 9,
+        "stats_total_deletions": 5
+      }
+    },
+    "s_c13651dc12ec67": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "96b596ce-eac6-42a6-8066-e9e28b4619fc",
+        "model": "grok-4.7"
+      },
+      "human_author": "phantom2291 <phantom2291@users.noreply.github.com>",
+      "custom_attributes": {
+        "stats_models": {"grok-4.7":{"additions":495624}},
+        "stats_total_additions": 495624
+      }
+    }
+  }
+}
