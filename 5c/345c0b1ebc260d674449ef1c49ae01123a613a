@@ -1,0 +1,36 @@
+native/binary-options/src/main/kotlin/org/jetbrains/kotlin/config/nativeBinaryOptions/BinaryOptions.kt
+  s_dbceb45a5981d5::t_4261a09cec42b2 83
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "5.30.15",
+  "base_commit_sha": "5c345c0b1ebc260d674449ef1c49ae01123a613a",
+  "prompts": {},
+  "sessions": {
+    "s_69a546793ff94d": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "f5945b33-fb68-48aa-962a-511426ea34d4",
+        "model": "default"
+      },
+      "human_author": "qq_49092415 <zhengsunliang@huawei.com>",
+      "custom_attributes": {
+        "stats_models": {"default":{"additions":495624}},
+        "stats_total_additions": 495624
+      }
+    },
+    "s_dbceb45a5981d5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a286f5-cfa1-73a3-b236-62385592af32",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "qq_49092415 <zhengsunliang@huawei.com>",
+      "custom_attributes": {
+        "stats_models": {"gpt-6.3-astra":{"additions":1,"deletions":1}},
+        "stats_total_additions": 1,
+        "stats_total_deletions": 1
+      }
+    }
+  }
+}
