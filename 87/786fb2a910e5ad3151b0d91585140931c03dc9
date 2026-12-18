@@ -58,11 +58,25 @@ native/native.tests/tests/org/jetbrains/kotlin/konan/test/blackbox/ParallelObjec
   s_5895076923cdb6::t_6cc50873b64517 310
   s_5895076923cdb6::t_975b345d9bc58e 454
   s_5895076923cdb6::t_e2de03871559c0 223-225,227-229
+  s_5895076923cdb6::t_88a54274848d55 32-39,43,56,59,62,65,69-72,163-192,194-209,211-216,218-227,238-277,279,283-299,306-307,311,317-322,324,327-333,347,355-370,399,403,416-429,432-458,461,467-471,476-477,487,499-540
+  s_5895076923cdb6::t_e18fc3e45c44e5 47-51,66-68,75-80,300-304,308-310,312-316,323,325-326,335-336,346,371-376,387-398,400-402,404-415,430-431,459-460,462-466,472-475,479-486,488-496
+  s_5895076923cdb6::t_486826e5983e07 228-237
+  s_5895076923cdb6::t_0dadcf99825ab2 305
+  s_5895076923cdb6::t_3790d75d85f1de 334
+  s_5895076923cdb6::t_08b315cf778f68 348
 native/binary-options/src/main/kotlin/org/jetbrains/kotlin/config/nativeBinaryOptions/BinaryOptions.kt
   s_dbceb45a5981d5::t_e2fe0fa299d0f0 82
 kotlin-native/backend.native/compiler/ir/backend.native/src/org/jetbrains/kotlin/backend/konan/driver/phases/TopLevelPhases.kt
   s_dbceb45a5981d5::t_e2fe0fa299d0f0 8-9,444,515-517,535,545,547,557
   s_66832ff7e77527::t_d43b77db2ebe4a 2,10-12,14,34,36,483-514,518-525
+  s_f6598616899a95::t_19ee126513f45d 499-514
+  s_fa186bc909317a::t_bbb173028f423e 2
+  s_5895076923cdb6::t_0820c202d2bd35 496-498
+  s_fa186bc909317a::t_9771f59f863767 486,495,518-525
+  s_f6598616899a95::t_a1f0afa41c5196 10-12,14,34
+  s_fa186bc909317a::t_13560654310dbb 483-485,487-488,491-494
+  s_fa186bc909317a::t_33a6c48800700e 489-490
+  s_f6598616899a95::t_ed9221ec7767b3 36
 kotlin-native/backend.native/compiler/ir/backend.native/src/org/jetbrains/kotlin/backend/konan/driver/phases/ObjectFiles.kt
   s_dbceb45a5981d5::t_e2fe0fa299d0f0 19,31
 kotlin-native/backend.native/compiler/ir/backend.native/src/org/jetbrains/kotlin/backend/konan/BitcodeCompiler.kt
@@ -79,6 +93,7 @@ kotlin-native/libllvmext/src/main/include/CAPIExtensions.h
   s_5895076923cdb6::t_d19e92144b4f39 73
   s_5895076923cdb6::t_369d53eddaac9d 79-80
   s_5895076923cdb6::t_6147238825b54c 83-85
+  s_f6598616899a95::t_c722aa831840de 73,79-80,86-87
 kotlin-native/libllvmext/src/main/cpp/ParallelObjectEmission.cpp
   s_dbceb45a5981d5::t_e2fe0fa299d0f0 1-7,10-12,16-18,21-28,30-43,75-80,83-92,557-567,576-581,582-602,755-759,766,767-772,793,834,837,841,849,861,863-869,870-872,874-876,878-881,883-885,896-902,906-913,914,915-926,944-949,951-988,998-1002,1004,1017-1030,1040-1047
   s_5895076923cdb6::t_ff0f804c8feb45 412
@@ -159,24 +174,77 @@ kotlin-native/libllvmext/src/main/cpp/ParallelObjectEmission.cpp
   s_5895076923cdb6::t_8e9f0157ab8298 776-778
   s_5895076923cdb6::t_79fdc9763902ec 1039
   s_5895076923cdb6::t_3a02f2046f9329 50-67
+  s_f6598616899a95::t_0e7da47789e19d 9
+  s_f6598616899a95::t_c47b85512b6487 761-762
+  s_f6598616899a95::t_72692fc871ed69 790,797
+  s_fa186bc909317a::t_1003f43d76bb63 930,933-943
+  s_f6598616899a95::t_ba918687bcbe9e 989-996
+  s_f6598616899a95::t_5c639fca34d6a3 527
+  s_f6598616899a95::t_9df38aacb53488 843
+  s_f6598616899a95::t_2d93c1cd7e8b47 997
+  s_f6598616899a95::t_89b9dec9f04418 29
+  s_f6598616899a95::t_8e93af18b6f199 70-71,550-555,574,603-610,773-776,802-803,810-814,820-823,827,838-840,844-846,850-851,853-859,903,905
+  s_f6598616899a95::t_a2a948808466d0 44,46,55,72-74,93-94,528-549
+  s_5895076923cdb6::t_54bb691122e456 690-691,698-703
+  s_f6598616899a95::t_90855eb89a46d4 8,13-14,19-20,62-63,81-82,503-504,556,882,1003
+  s_fa186bc909317a::t_74dc9252f45bac 47-49
+  s_5895076923cdb6::t_3c05831668b7e0 196,433
+  s_f6598616899a95::t_eb589f8310fdbd 45,950
+  s_5895076923cdb6::t_674e55e3466fa8 709,719-722
+  s_5895076923cdb6::t_8f35c216a49cd3 15,116,568-571,573,611-654,670,672-689,692-697,704-708,710-718,738-745,752,754,765,777-778,781,783-787,791-792,794-796,799-801,804-806,816,817-818,824-825,852,873,877,904,927,1005-1016
+  s_fa186bc909317a::t_8fd3ce1e501f49 931-932
+  s_f6598616899a95::t_1e3fdb92b0c3f7 56-61,95-110,217,388-398,400-404,406-410,412-414,415,417,502,735-737,764,788,1031,1038
+  s_f6598616899a95::t_c9135e8533950a 760,763
+  s_f6598616899a95::t_a7bc0ca196efed 111-112
+  s_5895076923cdb6::t_a15de213b980d6 928
+  s_f6598616899a95::t_990bf847a77c9c 1032-1037
+  s_f6598616899a95::t_ef41fe113b5618 575
+  s_f6598616899a95::t_a563067df633c7 1039
+  s_5895076923cdb6::t_bc5f9e60de916d 863-869,929
 native/utils/src/org/jetbrains/kotlin/konan/target/Linker.kt
   s_5895076923cdb6::t_e00577960a51c2 190-200,479-486
+  s_fa186bc909317a::t_ad7abf2c565e43 190-200
+  s_fa186bc909317a::t_35a65c88d6a645 479-486
 kotlin-native/backend.native/compiler/ir/backend.native/src/org/jetbrains/kotlin/backend/konan/driver/phases/Linker.kt
   s_5895076923cdb6::t_de49acc48f33c6 64-80
+  s_fa186bc909317a::t_d69f665601f881 64-80
 ---
 {
   "schema_version": "authorship/3.0.0",
   "git_ai_version": "5.30.15",
   "base_commit_sha": "87786fb2a910e5ad3151b0d91585140931c03dc9",
   "prompts": {},
+  "humans": {
+    "h_78211a3077e3d1": {
+      "author": "qq_49092415 <zhengsunliang@huawei.com>"
+    }
+  },
   "sessions": {
+    "s_32f6357eaeda8c": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "abea89a7-8859-4640-81b2-7fa19dc7859d",
+        "model": "default"
+      },
+      "human_author": "phantom2291 <phantom2291@users.noreply.github.com>",
+      "custom_attributes": {
+        "stats_models": {"default":{"additions":4644,"deletions":156}},
+        "stats_total_additions": 4644,
+        "stats_total_deletions": 156
+      }
+    },
     "s_5895076923cdb6": {
       "agent_id": {
         "tool": "cursor",
         "id": "ee1707e1-c630-481d-ab20-76f5f0327074",
         "model": "default"
       },
-      "human_author": "phantom2291 <phantom2291@users.noreply.github.com>"
+      "human_author": "phantom2291 <phantom2291@users.noreply.github.com>",
+      "custom_attributes": {
+        "stats_models": {"default":{"additions":988444,"deletions":1264}},
+        "stats_total_additions": 988444,
+        "stats_total_deletions": 1264
+      }
     },
     "s_66832ff7e77527": {
       "agent_id": {
@@ -185,6 +253,19 @@ kotlin-native/backend.native/compiler/ir/backend.native/src/org/jetbrains/kotlin
         "model": "grok-4.7"
       },
       "human_author": "phantom2291 <phantom2291@users.noreply.github.com>"
+    },
+    "s_6e5acc9f8fcfd4": {
+      "agent_id": {
+        "tool": "opencode2",
+        "id": "ses_e183d8d42ffeHg6BsAsyKmg8eg",
+        "model": "deepseek-v4-flash"
+      },
+      "human_author": "phantom2291 <phantom2291@users.noreply.github.com>",
+      "custom_attributes": {
+        "stats_models": {"deepseek-v4-flash":{"additions":2817,"deletions":1}},
+        "stats_total_additions": 2817,
+        "stats_total_deletions": 1
+      }
     },
     "s_dbceb45a5981d5": {
       "agent_id": {
@@ -199,16 +280,42 @@ kotlin-native/backend.native/compiler/ir/backend.native/src/org/jetbrains/kotlin
         "stats_total_deletions": 11
       }
     },
+    "s_ee32ae66c414d8": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "ac4c4f25-07bf-4eaf-a545-7cbe20268e02",
+        "model": "default"
+      },
+      "human_author": "phantom2291 <phantom2291@users.noreply.github.com>",
+      "custom_attributes": {
+        "stats_models": {"default":{"additions":498354}},
+        "stats_total_additions": 498354
+      }
+    },
     "s_f6598616899a95": {
       "agent_id": {
         "tool": "cursor",
         "id": "0dd01795-5af7-4b34-b5b5-82dc3d6e8584",
         "model": "default"
       },
-      "human_author": null,
+      "human_author": "phantom2291 <phantom2291@users.noreply.github.com>",
       "custom_attributes": {
-        "stats_models": {"default":{"additions":6}},
-        "stats_total_additions": 6
+        "stats_models": {"default":{"additions":1446,"deletions":994}},
+        "stats_total_additions": 1446,
+        "stats_total_deletions": 994
+      }
+    },
+    "s_fa186bc909317a": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "18c1c8b2-3838-4a0a-b4e3-7714bb4f571a",
+        "model": "default"
+      },
+      "human_author": "phantom2291 <phantom2291@users.noreply.github.com>",
+      "custom_attributes": {
+        "stats_models": {"default":{"additions":555,"deletions":302},"grok-4.7":{"additions":67,"deletions":38,"traces":["t_c47b671c041612"]}},
+        "stats_total_additions": 622,
+        "stats_total_deletions": 340
       }
     }
   }
