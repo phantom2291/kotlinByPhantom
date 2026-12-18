@@ -1,0 +1,40 @@
+native/native.tests/tests/org/jetbrains/kotlin/konan/test/blackbox/ParallelObjectFilesTest.kt
+  s_dbceb45a5981d5::t_e2fe0fa299d0f0 1-130
+native/binary-options/src/main/kotlin/org/jetbrains/kotlin/config/nativeBinaryOptions/BinaryOptions.kt
+  s_dbceb45a5981d5::t_e2fe0fa299d0f0 82
+kotlin-native/backend.native/compiler/ir/backend.native/src/org/jetbrains/kotlin/backend/konan/driver/phases/TopLevelPhases.kt
+  s_dbceb45a5981d5::t_e2fe0fa299d0f0 8-9,438,477-483,493,503,505,515
+kotlin-native/backend.native/compiler/ir/backend.native/src/org/jetbrains/kotlin/backend/konan/driver/phases/ObjectFiles.kt
+  s_dbceb45a5981d5::t_e2fe0fa299d0f0 19,31
+kotlin-native/backend.native/compiler/ir/backend.native/src/org/jetbrains/kotlin/backend/konan/BitcodeCompiler.kt
+  s_dbceb45a5981d5::t_e2fe0fa299d0f0 19-23
+kotlin-native/libllvmext/CMakeLists.txt
+  s_dbceb45a5981d5::t_e2fe0fa299d0f0 44
+kotlin-native/backend.native/compiler/ir/backend.native/src/org/jetbrains/kotlin/backend/konan/LlvmBitcodeCompiler.kt
+  s_dbceb45a5981d5::t_e2fe0fa299d0f0 11-12,15,21-23,39-57
+kotlin-native/libllvmext/src/main/include/CAPIExtensions.h
+  s_dbceb45a5981d5::t_e2fe0fa299d0f0 73-77
+kotlin-native/libllvmext/src/main/cpp/ParallelObjectEmission.cpp
+  s_dbceb45a5981d5::t_e2fe0fa299d0f0 1-323
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "5.30.15",
+  "base_commit_sha": "2ff1ba5beae5e798adc46fad9cc7fc74bf9901bc",
+  "prompts": {},
+  "sessions": {
+    "s_dbceb45a5981d5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a286f5-cfa1-73a3-b236-62385592af32",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "qq_49092415 <zhengsunliang@huawei.com>",
+      "custom_attributes": {
+        "stats_models": {"gpt-6.3-astra":{"additions":496128,"deletions":11}},
+        "stats_total_additions": 496128,
+        "stats_total_deletions": 11
+      }
+    }
+  }
+}
